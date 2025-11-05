@@ -103,8 +103,3 @@ This dashboard helps educational institutions:
 
 ---
 
-## 🏷️ GitHub Description
-> **Swadesi Students Performance Dashboard (FP20)**  
-> A Power BI dashboard analyzing academic performance across subjects, years, and teachers.  
-> Features include student score tracking, grade distribution, teacher evaluation, and top performer identification.  
-> Built for actionable insights into learning outcomes and teaching efficiency.
